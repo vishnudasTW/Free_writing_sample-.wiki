@@ -1,4 +1,4 @@
-# The importance of recycling and waste management
+# Introduction 
 
  Recycling is the process of breaking down used products and rebuilding something new or
 value-added products from them. In today’s world, we follow the use and throw away culture,
@@ -8,6 +8,9 @@ decay the plastic waste and decompose it into the soil. To make our planet green
 we should need to follow effective recycling methods as a daily practice.
 
 ## 3 R’s of waste management
+
+![image](https://user-images.githubusercontent.com/92569350/162499582-441bd199-efe6-4c73-8c89-4cc4f341f21c.png)
+
 
 The best way to diminish the waste production curve is to follow the 3 R’s. The first step is to
 **reduce** the usage of single-use materials. These are the materials that can be used one time, later
