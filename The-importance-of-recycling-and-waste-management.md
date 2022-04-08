@@ -1,4 +1,4 @@
-# Introduction 
+## Introduction 
 
  Recycling is the process of breaking down used products and rebuilding something new or
 value-added products from them. In today’s world, we follow the use and throw away culture,
