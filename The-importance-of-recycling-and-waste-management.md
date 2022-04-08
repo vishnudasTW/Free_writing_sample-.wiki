@@ -19,5 +19,10 @@ products by minimizing the waste generation. Thus, new products are evolved from
 ## Benefits of recycling
 The major benefits of recycling are:
 * Conservation of natural resources.
-* Reduction in the amount of waste produced.
+* Reduction in amount of waste produced.
 * Prevention of over usage of resources.
+
+## Conclusion 
+Recycling is the best method to reduce pollution and global warming. All citizens should
+follow effective waste management procedures to minimize the waste contribution. Follow the rule
+of 3 R’s for effective waste management.
