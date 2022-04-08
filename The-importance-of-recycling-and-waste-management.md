@@ -16,7 +16,7 @@ metal or glass bottles. These bottles will last long more time compared to singl
 The last and effective step is **recycling**. Here the waste products are converted into value-added
 products by minimizing the waste generation. Thus, new products are evolved from waste materials.
 
-
+## Benefits of recycling
 The major benefits of recycling are:
 * Conservation of natural resources.
 * Reduction in the amount of waste produced.
